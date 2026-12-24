@@ -5,7 +5,7 @@ import photo from "../../img/smile3.png"
 export function PhotoUser() {
     return (
         <div className={styles.editPhotoUser}>
-            <img src={photo}/>
+            <span role="img" aria-label="User">🙂</span>
         </div>
     )
 }
